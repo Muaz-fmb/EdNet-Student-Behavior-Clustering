@@ -81,14 +81,3 @@ ednet/
 └── README.md
 ```
 
-## Future Work
-- Fine-tune clustering parameters
-- Implement additional clustering algorithms
-- Develop predictive models based on behavioral clusters
-- Analyze temporal patterns in student behavior
-
-## Author
-Research project for UDST Gamification study
-
-## License
-Educational and research purposes
